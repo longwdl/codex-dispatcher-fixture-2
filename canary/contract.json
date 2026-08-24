@@ -1,0 +1,10 @@
+{
+  "repository": "longwdl/codex-dispatcher-fixture-2",
+  "schema_version": 1,
+  "mutable_paths": [
+    "canary/target.txt"
+  ],
+  "required_check": "higher-value-canary",
+  "contains_real_secrets": false,
+  "allows_external_side_effects": false
+}
